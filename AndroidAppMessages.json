@@ -1,6 +1,6 @@
 {
-  "version": 28,
-  "updatedAt": "2026-11-27",
+  "version": 29,
+  "updatedAt": "2026-11-29",
   "messages": [
     {
       "id": "20261127-brand-label",
@@ -256,16 +256,16 @@
   "versionTour": {
     "latestVersion": "1.3.2",
     "title": "Kwhit 1.3.2 更新",
-    "content": "• 附近地圖可放大全螢幕，移動就能搜尋這一區\n• 充電通知會顯示充電功率和預估完成時間\n• 首次匯入有截圖教學，辨識更多業者\n• 目的地充電等不到帳單時，可自己填金額或關閉",
+    "content": "• App 語言設為繁體中文時，介面正確顯示繁中\n• 截圖辨識全面重構，漫遊等明細讀取更準確\n• 充電站點統一以營運商顯示，不再依付款 App 分類\n• Tesla 虛擬鑰匙配對失敗時，會提示用原車主帳號綁定\n• 自動記錄與評分邀請流程更順",
     "titleI18n": {
       "zh": "Kwhit 1.3.2 更新",
-      "en": "What's new in Kwhit 1.3.2",
-      "ja": "Kwhit 1.3.2 の新機能"
+      "en": "Kwhit 1.3.2 Update",
+      "ja": "Kwhit 1.3.2 アップデート"
     },
     "contentI18n": {
-      "zh": "• 附近地圖可放大全螢幕，移動就能搜尋這一區\n• 充電通知會顯示充電功率和預估完成時間\n• 首次匯入有截圖教學，辨識更多業者\n• 目的地充電等不到帳單時，可自己填金額或關閉",
-      "en": "• Full-screen nearby map, search as you move\n• Charging power and finish time in the charging notification\n• Screenshot guide for first import, more operators\n• Destination Charging bill not coming? Enter the amount yourself or dismiss it",
-      "ja": "• 周辺マップを全画面に。動かすとそのエリアを検索\n• 充電通知に充電出力と完了予定時刻\n• 初回取り込みのガイドを追加。対応事業者も拡大\n• 目的地充電の請求が届かないときは、金額を自分で入力するか閉じられます"
+      "zh": "• App 語言設為繁體中文時，介面正確顯示繁中\n• 截圖辨識全面重構，漫遊等明細讀取更準確\n• 充電站點統一以營運商顯示，不再依付款 App 分類\n• Tesla 虛擬鑰匙配對失敗時，會提示用原車主帳號綁定\n• 自動記錄與評分邀請流程更順",
+      "en": "• Traditional Chinese app language now shows the correct Traditional Chinese UI\n• Rebuilt screenshot recognition for more accurate roaming and receipt reading\n• Charging stations are now grouped by operator, not by payment app\n• Clearer Tesla virtual-key pairing tip when the owner account is required\n• Smoother auto-log and rating prompts",
+      "ja": "• アプリの言語を繁体字中国語にすると、正しく繁体字で表示されるように\n• スクリーンショット認識を全面刷新し、ローミングなどの明細をより正確に読み取り\n• 充電スポットは決済アプリではなく、運営事業者ごとに表示されるように\n• Tesla バーチャルキーのペアリングに失敗した場合、オーナーアカウントでの連携を案内\n• 自動記録と評価のお願いの流れをよりスムーズに"
     }
   }
 }
