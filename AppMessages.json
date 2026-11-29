@@ -1,6 +1,6 @@
 {
-  "version": 55,
-  "updatedAt": "2026-11-27",
+  "version": 56,
+  "updatedAt": "2026-11-30",
   "messages": [
     {
       "id": "20261127-brand-label",
@@ -280,18 +280,18 @@
     }
   ],
   "versionTour": {
-    "latestVersion": "2.2.1",
-    "title": "Kwhit 2.2.1 更新",
-    "content": "• 新增日文介面，支援日圓和日本充電站\n• 附近地圖可放大全螢幕，移動就能搜尋這一區\n• 動態島顯示充電功率和預估完成時間\n• 首次匯入有截圖教學，辨識更多業者",
+    "latestVersion": "2.2.2",
+    "title": "Kwhit 2.2.2 更新",
+    "content": "• 截圖辨識全面重構，漫遊等明細讀取更準確\n• 充電站點統一以營運商顯示，不再依付款 App 分類\n• Tesla 虛擬鑰匙配對失敗時，會提示用原車主帳號綁定\n• 自動記錄與評分邀請流程更順，較不易卡住",
     "titleI18n": {
-      "zh": "Kwhit 2.2.1 更新",
-      "en": "What's new in Kwhit 2.2.1",
-      "ja": "Kwhit 2.2.1 の新機能"
+      "zh": "Kwhit 2.2.2 更新",
+      "en": "Kwhit 2.2.2 Update",
+      "ja": "Kwhit 2.2.2 アップデート"
     },
     "contentI18n": {
-      "zh": "• 新增日文介面，支援日圓和日本充電站\n• 附近地圖可放大全螢幕，移動就能搜尋這一區\n• 動態島顯示充電功率和預估完成時間\n• 首次匯入有截圖教學，辨識更多業者",
-      "en": "• Japanese, with yen and stations in Japan\n• Full-screen nearby map, search as you move\n• Charging power and finish time on Dynamic Island\n• Screenshot guide for first import, more operators",
-      "ja": "• 日本語に対応。円表示と日本の充電スポットも\n• 周辺マップを全画面に。動かすとそのエリアを検索\n• Dynamic Island に充電出力と完了予定時刻\n• 初回取り込みのガイドを追加。対応事業者も拡大"
+      "zh": "• 截圖辨識全面重構，漫遊等明細讀取更準確\n• 充電站點統一以營運商顯示，不再依付款 App 分類\n• Tesla 虛擬鑰匙配對失敗時，會提示用原車主帳號綁定\n• 自動記錄與評分邀請流程更順，較不易卡住",
+      "en": "• Rebuilt screenshot recognition for more accurate roaming and receipt reading\n• Charging stations are now grouped by operator, not by payment app\n• Clearer Tesla virtual-key pairing tip when the owner account is required\n• Smoother auto-log and rating prompts",
+      "ja": "• スクリーンショット認識を全面刷新し、ローミングなどの明細をより正確に読み取り\n• 充電スポットは決済アプリではなく、運営事業者ごとに表示されるように\n• Tesla バーチャルキーのペアリングに失敗した場合、オーナーアカウントでの連携を案内\n• 自動記録と評価のお願いの流れをよりスムーズに"
     }
   }
 }
