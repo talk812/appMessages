@@ -1,7 +1,31 @@
 {
-  "version": 57,
-  "updatedAt": "2026-11-30",
+  "version": 58,
+  "updatedAt": "2026-12-01",
   "messages": [
+    {
+      "id": "20261201-community-summary",
+      "title": "Kwhit 社群小結｜跟 9 月比長大了多少",
+      "body": "謝謝大家一路回報缺站、缺車、電價與用車數據。\n跟 9 月那篇小結比，現在大概是這樣：\n\n📍 充電站點目錄\n・收錄超過 1,600 個站點（9 月約 1,000，多了 6 成）\n・涵蓋約 50 家營運商（9 月約 40 家）\n\n🙌 社群回報缺站\n・累計約 860 筆缺站回報（9 月約 200，變成 4 倍多）\n・約 500 筆通過審核納入目錄（9 月約 150，變成 3 倍多）\n\n🚙 車款目錄\n・367 款車、21 個品牌（9 月 300 款、19 個品牌，多了 67 款）\n\n📊 站點與電價貢獻\n・約 10,000 筆站點貢獻（9 月約 4,000，變成 2.5 倍）\n・約 16,000 筆電價樣本（9 月約 5,000，變成 3 倍多）\n\n🔋 用車基準（匿名樣本）\n・約 80 款車有社群基準數據（9 月約 50 款）\n・約 420 筆匿名用車樣本（9 月約 180，變成 2 倍多）\n\n短短兩個多月，每一項都是車友一筆一筆回報出來的，謝謝大家 🙏\nKwhit 一直想做的，是把台灣充電這件事變得更好查、更好記、也更透明。\n缺了哪一站、少了哪個車款、電價不準，都歡迎直接在 App 裡回報，我會繼續一筆一筆補進去。",
+      "url": "https://www.threads.com/@kwhit.social/post/DgZQ9IWEYUw",
+      "imageURL": null,
+      "imageName": null,
+      "publishedAt": "2026-12-01T05:50:19Z",
+      "pinned": false,
+      "popup": true,
+      "audience": {
+        "countries": [
+          "TW"
+        ]
+      },
+      "titleI18n": {
+        "en": "Kwhit community recap: how much we've grown since September",
+        "ja": "Kwhitコミュニティまとめ｜9月からどれだけ成長したか"
+      },
+      "bodyI18n": {
+        "en": "Thank you for reporting missing stations, missing cars, prices, and driving data.\nCompared with the September recap, here's where things stand:\n\n📍 Station catalog\n・Over 1,600 stations (about 1,000 in Sept, up 60%)\n・About 50 operators (about 40 in Sept)\n\n🙌 Missing-station reports\n・About 860 reports in total (about 200 in Sept, over 4x)\n・About 500 approved and added (about 150 in Sept, over 3x)\n\n🚙 Vehicle catalog\n・367 models from 21 brands (300 models, 19 brands in Sept; 67 more)\n\n📊 Station and price contributions\n・About 10,000 station contributions (about 4,000 in Sept, 2.5x)\n・About 16,000 price samples (about 5,000 in Sept, over 3x)\n\n🔋 Driving benchmarks (anonymous)\n・About 80 models with community benchmarks (about 50 in Sept)\n・About 420 anonymous driving samples (about 180 in Sept, over 2x)\n\nIn just over two months, every number came from drivers reporting one by one. Thank you 🙏\nKwhit's goal is to make charging in Taiwan easier to look up, easier to track, and more transparent.\nIf a station, car model, or price is missing or wrong, report it right in the app and I'll keep adding them.",
+        "ja": "未登録の充電スポットや車種、料金、走行データの報告をありがとうございます。\n9月のまとめと比べると、現在はこんな感じです。\n\n📍 充電スポットカタログ\n・1,600か所以上を収録（9月は約1,000、6割増）\n・約50社の運営会社（9月は約40社）\n\n🙌 未登録スポットの報告\n・累計約860件（9月は約200件、4倍以上）\n・約500件が審査を通過して収録（9月は約150件、3倍以上）\n\n🚙 車種カタログ\n・367車種・21ブランド（9月は300車種・19ブランド、67車種増）\n\n📊 スポットと料金の投稿\n・スポット投稿 約10,000件（9月は約4,000件、2.5倍）\n・料金サンプル 約16,000件（9月は約5,000件、3倍以上）\n\n🔋 走行ベンチマーク（匿名）\n・コミュニティデータのある車種 約80（9月は約50）\n・匿名走行サンプル 約420件（9月は約180件、2倍以上）\n\nこの2か月あまり、どの数字もドライバーの皆さんが一つずつ報告してくれたものです。ありがとうございます 🙏\nKwhitは、台湾の充電をもっと調べやすく、記録しやすく、透明にしたいと考えています。\n足りないスポットや車種、違っている料金があれば、アプリからそのまま報告してください。これからも一つずつ追加していきます。"
+      }
+    },
     {
       "id": "20261127-brand-label",
       "title": "站點品牌改照現場充電商標示",
@@ -11,7 +35,7 @@
       "imageName": null,
       "publishedAt": "2026-11-27T02:11:58Z",
       "pinned": false,
-      "popup": true,
+      "popup": false,
       "audience": {
         "countries": [
           "TW"
