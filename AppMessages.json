@@ -1,5 +1,5 @@
 {
-  "version": 59,
+  "version": 60,
   "updatedAt": "2026-12-01",
   "messages": [
     {
@@ -73,7 +73,7 @@
     {
       "id": "20261117-screenshot-guide",
       "title": "截圖記帳，截這一頁最準",
-      "body": "各家充電 App 的明細頁長得不一樣。我們整理了 Tesla、U-POWER、EVOASIS、EVALUE、星舟快充、特爾電力、電小二、evbar、蝦趴該截哪一頁、對準哪些欄位，截完分享給 Kwhit，時間、度數和金額就自動帶入。點這則看完整教學。",
+      "body": "各家充電 App 的明細頁長得不一樣。\n我整理了該截哪一頁、對準哪些欄位：\n\n・Tesla\n・U-POWER\n・EVOASIS\n・EVALUE\n・星舟快充\n・特爾電力\n・電小二\n・evbar\n・蝦趴\n\n截完分享給 Kwhit，時間、度數和金額就自動帶入。\n完整教學請點下方連結。",
       "url": "https://kwhit.app/screenshot-guide",
       "imageURL": null,
       "imageName": null,
@@ -91,9 +91,9 @@
         "ja": "このページのスクリーンショットがいちばん正確"
       },
       "bodyI18n": {
-        "zh": "各家充電 App 的明細頁長得不一樣。我們整理了 Tesla、U-POWER、EVOASIS、EVALUE、星舟快充、特爾電力、電小二、evbar、蝦趴該截哪一頁、對準哪些欄位，截完分享給 Kwhit，時間、度數和金額就自動帶入。點這則看完整教學。",
-        "en": "Every charging app's receipt page looks different. We put together which page to capture and which fields to frame for Tesla, U-POWER, EVOASIS, EVALUE, Star Charge, Taiwan Power Charge, Dian Xiao Er, evbar and Xiapa. Share the screenshot with Kwhit and the time, kWh and cost fill in automatically. Tap to see the full guide.",
-        "ja": "充電アプリごとに明細ページの見た目が違います。Tesla、U-POWER、EVOASIS、EVALUE、星舟快充、特爾電力、電小二、evbar、蝦趴について、どのページのどの項目を撮ればよいかをまとめました。撮って Kwhit に共有すれば、時刻・電力量・金額が自動で入力されます。タップすると詳しいガイドを表示します。"
+        "zh": "各家充電 App 的明細頁長得不一樣。\n我整理了該截哪一頁、對準哪些欄位：\n\n・Tesla\n・U-POWER\n・EVOASIS\n・EVALUE\n・星舟快充\n・特爾電力\n・電小二\n・evbar\n・蝦趴\n\n截完分享給 Kwhit，時間、度數和金額就自動帶入。\n完整教學請點下方連結。",
+        "en": "Every charging app's receipt page looks different.\nI put together which page to capture and which fields to frame:\n\n・Tesla\n・U-POWER\n・EVOASIS\n・EVALUE\n・星舟快充\n・特爾電力\n・電小二\n・evbar\n・蝦趴\n\nShare the screenshot with Kwhit and the time, kWh and cost fill in automatically.\nOpen the link below for the full guide.",
+        "ja": "充電アプリごとに明細ページの見た目が違います。\nどのページのどの項目を撮ればよいか、以下についてまとめました。\n\n・Tesla\n・U-POWER\n・EVOASIS\n・EVALUE\n・星舟快充\n・特爾電力\n・電小二\n・evbar\n・蝦趴\n\n撮って Kwhit に共有すれば、時刻・電力量・金額が自動で入力されます。\n詳しいガイドは下のリンクから開けます。"
       }
     },
     {
