@@ -1,7 +1,33 @@
 {
-  "version": 33,
-  "updatedAt": "2026-12-01",
+  "version": 34,
+  "updatedAt": "2026-12-03",
   "messages": [
+    {
+      "id": "20261203-charging-notification-request",
+      "title": "需要你幫一個小忙 🙏",
+      "body": "目前 Tesla 車主只要連結 Tesla 帳號並啟用自動紀錄，充完電就會自動進 Kwhit。\n\n我正在研究能不能讓其他充電業者的充電也自動記錄，少掉截圖那一步，目前還在評估階段。\n關鍵在於各家充電 App 推播的通知裡，有沒有度數、金額、站名這些資訊，所以想跟大家借看一下真實的通知 👀\n\n方便的話，請把充電 App 任何階段的通知截圖傳給我，開始充電、充電中、充電完成、付款都可以：\n・你用 iOS 還是 Android\n・是哪個充電 App\n・通知的標題和內文（車牌、發票資訊記得打碼）\n\n就算只有一句「充電完成」也很有幫助，這樣才知道哪家的資訊夠用。\n點下方按鈕到 Threads 留言或私訊 @kwhit.social，先謝謝大家 🙏",
+      "url": "https://www.threads.com/@kwhit.social/post/DgeCLkDH40k",
+      "imageURL": null,
+      "imageName": null,
+      "publishedAt": "2026-12-03T03:21:15Z",
+      "pinned": false,
+      "popup": true,
+      "audience": {
+        "countries": [
+          "TW"
+        ]
+      },
+      "titleI18n": {
+        "en": "Need a small favor 🙏",
+        "ja": "ちょっと手伝ってほしいことがあります 🙏",
+        "zh": "需要你幫一個小忙 🙏"
+      },
+      "bodyI18n": {
+        "en": "Tesla owners who connect their Tesla account and turn on automatic recording will have their charging sessions added to Kwhit automatically when charging finishes.\n\nI'm looking into whether charging at other operators can also be recorded automatically, so you can skip the screenshot step. This is still in the evaluation stage.\nThe key is whether each charging app's push notifications include details like kWh, amount, and station name, so I'd like to take a look at real notifications 👀\n\nIf it's convenient, please send me a screenshot of a charging app notification from any stage — charging started, charging in progress, charging complete, or payment:\n・Whether you use iOS or Android\n・Which charging app it is\n・The notification title and body (please mask license plates and invoice details)\n\nEven a single line that just says \"Charging complete\" is a big help — that's how I'll know which operators include enough information.\nTap the button below to comment on Threads or send a DM to @kwhit.social. Thank you 🙏",
+        "ja": "Teslaの車主は、Teslaアカウントを連携して自動記録をオンにすれば、充電が終わると自動でKwhitに入ります。\n\n他の充電事業者の充電も自動で記録して、スクリーンショットの手間を省けないか、今研究しています。まだ評価の段階です。\n鍵になるのは、各充電Appのプッシュ通知に電力量、金額、スポット名といった情報があるかどうかです。だから、実際の通知を見せてもらえたら助かります 👀\n\nよければ、充電Appのどの段階の通知でもいいので、スクリーンショットを送ってください。充電開始、充電中、充電完了、支払い、どれでも大丈夫です：\n・iOSとAndroidのどちらを使っているか\n・どの充電Appか\n・通知のタイトルと本文（ナンバープレートやインボイスの情報は必ず伏せてください）\n\n「充電完了」の一言だけでもとても助かります。どの事業者の情報が十分か、それで判断できます。\n下のボタンからThreadsでコメントするか、@kwhit.socialにメッセージを送ってください。よろしくお願いします 🙏",
+        "zh": "目前 Tesla 車主只要連結 Tesla 帳號並啟用自動紀錄，充完電就會自動進 Kwhit。\n\n我正在研究能不能讓其他充電業者的充電也自動記錄，少掉截圖那一步，目前還在評估階段。\n關鍵在於各家充電 App 推播的通知裡，有沒有度數、金額、站名這些資訊，所以想跟大家借看一下真實的通知 👀\n\n方便的話，請把充電 App 任何階段的通知截圖傳給我，開始充電、充電中、充電完成、付款都可以：\n・你用 iOS 還是 Android\n・是哪個充電 App\n・通知的標題和內文（車牌、發票資訊記得打碼）\n\n就算只有一句「充電完成」也很有幫助，這樣才知道哪家的資訊夠用。\n點下方按鈕到 Threads 留言或私訊 @kwhit.social，先謝謝大家 🙏"
+      }
+    },
     {
       "id": "20261201-community-summary",
       "title": "Kwhit 社群小結｜跟 9 月比長大了多少",
@@ -11,7 +37,7 @@
       "imageName": null,
       "publishedAt": "2026-12-01T05:50:19Z",
       "pinned": false,
-      "popup": true,
+      "popup": false,
       "audience": {
         "countries": [
           "TW"
