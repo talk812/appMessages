@@ -1,6 +1,6 @@
 {
-  "version": 61,
-  "updatedAt": "2026-12-03",
+  "version": 62,
+  "updatedAt": "2026-12-04",
   "messages": [
     {
       "id": "20261203-charging-notification-request",
@@ -344,42 +344,6 @@
       "zh": "• 截圖辨識全面重構，漫遊等明細讀取更準確\n• 充電站點統一以營運商顯示，不再依付款 App 分類\n• Tesla 虛擬鑰匙配對失敗時，會提示用原車主帳號綁定\n• 自動記錄與評分邀請流程更順，較不易卡住",
       "en": "• Rebuilt screenshot recognition for more accurate roaming and receipt reading\n• Charging stations are now grouped by operator, not by payment app\n• Clearer Tesla virtual-key pairing tip when the owner account is required\n• Smoother auto-log and rating prompts",
       "ja": "• スクリーンショット認識を全面刷新し、ローミングなどの明細をより正確に読み取り\n• 充電スポットは決済アプリではなく、運営事業者ごとに表示されるように\n• Tesla バーチャルキーのペアリングに失敗した場合、オーナーアカウントでの連携を案内\n• 自動記録と評価のお願いの流れをよりスムーズに"
-    }
-  },
-  "reviewCampaign": {
-    "id": "evoasis-test-20261130",
-    "startAt": "2026-11-30T14:00:00+08:00",
-    "endAt": "2026-12-01T14:00:00+08:00",
-    "operatorIds": [
-      "evoasis"
-    ],
-    "prompt": {
-      "enabled": true,
-      "title": "EVOASIS 充電評價抽充電金",
-      "titleI18n": {
-        "en": "Review this EVOASIS station to win credit",
-        "ja": "EVOASISのレビューで充電クレジットが当たる"
-      },
-      "body": "留下評價，再到 Threads 活動貼文留言你在哪一站，就能參加抽獎",
-      "bodyI18n": {
-        "en": "Leave a review, then comment on our Threads post to enter.",
-        "ja": "レビュー後、Threadsの投稿にコメントすると応募完了"
-      }
-    },
-    "threadsShare": {
-      "enabled": true,
-      "url": "https://www.threads.com/share/_mR9_1yWs",
-      "buttonLabel": "到 Threads 留言參加抽獎",
-      "buttonLabelI18n": {
-        "en": "Comment on Threads to enter",
-        "ja": "Threadsでコメントして応募"
-      },
-      "text": "我在 {station} 充電，剛在 Kwhit 留下評價！#{hashtag}",
-      "textI18n": {
-        "en": "I charged at {station} and reviewed it on Kwhit! #{hashtag}",
-        "ja": "{station}で充電してKwhitにレビューしました！#{hashtag}"
-      },
-      "hashtag": "KwhitxEVOASIS"
     }
   }
 }
