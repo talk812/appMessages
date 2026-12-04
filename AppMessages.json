@@ -1,6 +1,6 @@
 {
-  "version": 62,
-  "updatedAt": "2026-12-04",
+  "version": 63,
+  "updatedAt": "2026-12-05",
   "messages": [
     {
       "id": "20261203-charging-notification-request",
@@ -332,18 +332,18 @@
     }
   ],
   "versionTour": {
-    "latestVersion": "2.2.2",
-    "title": "Kwhit 2.2.2 更新",
-    "content": "• 截圖辨識全面重構，漫遊等明細讀取更準確\n• 充電站點統一以營運商顯示，不再依付款 App 分類\n• Tesla 虛擬鑰匙配對失敗時，會提示用原車主帳號綁定\n• 自動記錄與評分邀請流程更順，較不易卡住",
+    "latestVersion": "2.2.3",
+    "title": "Kwhit 2.2.3 更新",
+    "content": "• 新增儲值優惠：儲值有贈送時換算實付成本，報表可切換「以實付計算」\n• 保養提醒改版：除了里程，也能依時間提醒，列表與編輯頁重新整理\n• 年度回顧改顯示實際里程，儀表紀錄不足時會標示為等效里程\n• 截圖辨識更能補齊充電起迄時間，跨月還沒記錄時，點開月報會顯示上個月",
     "titleI18n": {
-      "zh": "Kwhit 2.2.2 更新",
-      "en": "Kwhit 2.2.2 Update",
-      "ja": "Kwhit 2.2.2 アップデート"
+      "zh": "Kwhit 2.2.3 更新",
+      "en": "Kwhit 2.2.3 Update",
+      "ja": "Kwhit 2.2.3 アップデート"
     },
     "contentI18n": {
-      "zh": "• 截圖辨識全面重構，漫遊等明細讀取更準確\n• 充電站點統一以營運商顯示，不再依付款 App 分類\n• Tesla 虛擬鑰匙配對失敗時，會提示用原車主帳號綁定\n• 自動記錄與評分邀請流程更順，較不易卡住",
-      "en": "• Rebuilt screenshot recognition for more accurate roaming and receipt reading\n• Charging stations are now grouped by operator, not by payment app\n• Clearer Tesla virtual-key pairing tip when the owner account is required\n• Smoother auto-log and rating prompts",
-      "ja": "• スクリーンショット認識を全面刷新し、ローミングなどの明細をより正確に読み取り\n• 充電スポットは決済アプリではなく、運営事業者ごとに表示されるように\n• Tesla バーチャルキーのペアリングに失敗した場合、オーナーアカウントでの連携を案内\n• 自動記録と評価のお願いの流れをよりスムーズに"
+      "zh": "• 新增儲值優惠：儲值有贈送時換算實付成本，報表可切換「以實付計算」\n• 保養提醒改版：除了里程，也能依時間提醒，列表與編輯頁重新整理\n• 年度回顧改顯示實際里程，儀表紀錄不足時會標示為等效里程\n• 截圖辨識更能補齊充電起迄時間，跨月還沒記錄時，點開月報會顯示上個月",
+      "en": "• New Prepaid Bonus: turn top-up bonuses into what you actually paid, and switch reports to “amount actually paid”\n• Redesigned Maintenance Reminders: remind by date as well as mileage, with refreshed list and edit screens\n• Year in Review now shows actual mileage, labeled as equivalent mileage when odometer data is limited\n• Screenshot recognition fills in more charging start and end times; after a month change, if you haven't logged anything yet, opening the monthly report shows last month",
+      "ja": "• 「プリペイド特典」を追加：チャージのボーナスを実質負担額に換算し、レポートを「実質負担で計算」に切り替え可能\n• メンテナンスリマインドを刷新：走行距離に加えて日付でも通知、一覧と編集画面を整理\n• 年間レビューは実際の走行距離を表示。メーター記録が少ない場合は換算走行距離と明示\n• スクリーンショット認識で充電の開始・終了時刻をより補完。月が替わってまだ記録がないときは、月報を開くと先月を表示"
     }
   }
 }
