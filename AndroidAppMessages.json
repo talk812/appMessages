@@ -1,6 +1,6 @@
 {
-  "version": 36,
-  "updatedAt": "2026-12-04",
+  "version": 37,
+  "updatedAt": "2026-12-10",
   "messages": [
     {
       "id": "20261203-charging-notification-request",
@@ -306,18 +306,18 @@
     }
   ],
   "versionTour": {
-    "latestVersion": "1.3.3",
-    "title": "Kwhit 1.3.3 更新",
-    "content": "• 新增儲值優惠：儲值有贈送時換算實付成本，報表可切換「以實付計算」\n• 保養提醒改版：除了里程，也能依時間提醒，列表與編輯頁重新整理\n• 年度回顧改顯示實際里程，儀表紀錄不足時會標示為等效里程\n• 截圖辨識更能補齊充電起迄時間，跨月還沒記錄時，點開月報會顯示上個月\n• 站點價格的幣別依站點所在地顯示，不再跟著主要幣別",
+    "latestVersion": "1.4.0",
+    "title": "Kwhit 1.4.0 更新",
+    "content": "• 地圖全面升級：標出車主實付電價，一點跳到畫面內最便宜的站\n• 全螢幕搜尋站名與地址，拖曳地圖自動更新\n• 新增篩選面板；同地點的站合併成一個圖釘，現場資訊與留言一起看\n• 無品牌充電卡帶入站名更準確",
     "titleI18n": {
-      "zh": "Kwhit 1.3.3 更新",
-      "en": "Kwhit 1.3.3 Update",
-      "ja": "Kwhit 1.3.3 アップデート"
+      "zh": "Kwhit 1.4.0 更新",
+      "en": "Kwhit 1.4.0 Update",
+      "ja": "Kwhit 1.4.0 アップデート"
     },
     "contentI18n": {
-      "zh": "• 新增儲值優惠：儲值有贈送時換算實付成本，報表可切換「以實付計算」\n• 保養提醒改版：除了里程，也能依時間提醒，列表與編輯頁重新整理\n• 年度回顧改顯示實際里程，儀表紀錄不足時會標示為等效里程\n• 截圖辨識更能補齊充電起迄時間，跨月還沒記錄時，點開月報會顯示上個月\n• 站點價格的幣別依站點所在地顯示，不再跟著主要幣別",
-      "en": "• New Prepaid Bonus: turn top-up bonuses into what you actually paid, and switch reports to “amount actually paid”\n• Redesigned Maintenance Reminders: remind by date as well as mileage, with refreshed list and edit screens\n• Year in Review now shows actual mileage, labeled as equivalent mileage when odometer data is limited\n• Screenshot recognition fills in more charging start and end times; after a month change, if you haven't logged anything yet, opening the monthly report shows last month\n• Station prices now use the currency of the station's country, not your primary currency",
-      "ja": "• 「プリペイド特典」を追加：チャージのボーナスを実質負担額に換算し、レポートを「実質負担で計算」に切り替え可能\n• メンテナンスリマインドを刷新：走行距離に加えて日付でも通知、一覧と編集画面を整理\n• 年間レビューは実際の走行距離を表示。メーター記録が少ない場合は換算走行距離と明示\n• スクリーンショット認識で充電の開始・終了時刻をより補完。月が替わってまだ記録がないときは、月報を開くと先月を表示\n• スタンド料金の通貨は、メイン通貨ではなくスタンドのある国の通貨で表示"
+      "zh": "• 地圖全面升級：標出車主實付電價，一點跳到畫面內最便宜的站\n• 全螢幕搜尋站名與地址，拖曳地圖自動更新\n• 新增篩選面板；同地點的站合併成一個圖釘，現場資訊與留言一起看\n• 無品牌充電卡帶入站名更準確",
+      "en": "• Map upgrade: see what drivers actually paid and jump to the cheapest station in view\n• Search stations and addresses on the full-screen map; it updates as you drag\n• New filter panel; stations at the same spot share one pin, with on-site info and comments\n• More accurate station names for unbranded charging cards",
+      "ja": "• マップを大幅アップグレード：ドライバーが実際に払った料金を表示し、表示範囲の最安スポットへワンタップ\n• 全画面マップでスポット名・住所を検索、動かすと自動で更新\n• 絞り込みパネルを追加。同じ場所のスポットは1つのピンにまとめ、現地情報とコメントも表示\n• ブランドなしの充電カードはスポット名をより正確に入力"
     }
   }
 }
