@@ -46,7 +46,10 @@ def explain(path: str, text: str, err: json.JSONDecodeError) -> str:
     lines = text.splitlines()
     line = lines[line_no - 1] if 0 < line_no <= len(lines) else ""
     before = text[: err.pos].rstrip()
-    if err.msg.startswith("Expecting value") and before.endswith(","):
+    trailing = "trailing comma" in err.msg.lower() or (
+        err.msg.startswith("Expecting value") and before.endswith(",")
+    )
+    if trailing:
         return (
             f"{path}: trailing comma is not valid JSON (line {line_no}). "
             "Remove the comma after the previous value."
