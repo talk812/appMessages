@@ -1,0 +1,19 @@
+name: Inbox image URL
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Reject SVG inbox images
+        run: python3 scripts/check_image_url.py
+      - name: Prove the check against the SVG inbox image
+        run: python3 tests/test_check_image_url.py
