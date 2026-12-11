@@ -1,6 +1,6 @@
 {
-  "version": 63,
-  "updatedAt": "2026-12-05",
+  "version": 64,
+  "updatedAt": "2026-12-12",
   "messages": [
     {
       "id": "20261203-charging-notification-request",
@@ -332,18 +332,18 @@
     }
   ],
   "versionTour": {
-    "latestVersion": "2.2.3",
-    "title": "Kwhit 2.2.3 更新",
-    "content": "• 新增儲值優惠：儲值有贈送時換算實付成本，報表可切換「以實付計算」\n• 保養提醒改版：除了里程，也能依時間提醒，列表與編輯頁重新整理\n• 年度回顧改顯示實際里程，儀表紀錄不足時會標示為等效里程\n• 截圖辨識更能補齊充電起迄時間，跨月還沒記錄時，點開月報會顯示上個月",
+    "latestVersion": "2.3.0",
+    "title": "Kwhit 2.3.0 更新",
+    "content": "• 地圖全面升級：標出車主實付電價，一點跳到畫面內最便宜的站\n• 全螢幕搜尋地點與充電站，拖曳地圖自動更新\n• 新增篩選面板；同地點的站合併成一個圖釘，現場資訊與留言一起看\n• 換新手機引導驗證，Tesla 紀錄載入更順；無品牌充電卡帶入站名更準確",
     "titleI18n": {
-      "zh": "Kwhit 2.2.3 更新",
-      "en": "Kwhit 2.2.3 Update",
-      "ja": "Kwhit 2.2.3 アップデート"
+      "zh": "Kwhit 2.3.0 更新",
+      "en": "Kwhit 2.3.0 Update",
+      "ja": "Kwhit 2.3.0 アップデート"
     },
     "contentI18n": {
-      "zh": "• 新增儲值優惠：儲值有贈送時換算實付成本，報表可切換「以實付計算」\n• 保養提醒改版：除了里程，也能依時間提醒，列表與編輯頁重新整理\n• 年度回顧改顯示實際里程，儀表紀錄不足時會標示為等效里程\n• 截圖辨識更能補齊充電起迄時間，跨月還沒記錄時，點開月報會顯示上個月",
-      "en": "• New Prepaid Bonus: turn top-up bonuses into what you actually paid, and switch reports to “amount actually paid”\n• Redesigned Maintenance Reminders: remind by date as well as mileage, with refreshed list and edit screens\n• Year in Review now shows actual mileage, labeled as equivalent mileage when odometer data is limited\n• Screenshot recognition fills in more charging start and end times; after a month change, if you haven't logged anything yet, opening the monthly report shows last month",
-      "ja": "• 「プリペイド特典」を追加：チャージのボーナスを実質負担額に換算し、レポートを「実質負担で計算」に切り替え可能\n• メンテナンスリマインドを刷新：走行距離に加えて日付でも通知、一覧と編集画面を整理\n• 年間レビューは実際の走行距離を表示。メーター記録が少ない場合は換算走行距離と明示\n• スクリーンショット認識で充電の開始・終了時刻をより補完。月が替わってまだ記録がないときは、月報を開くと先月を表示"
+      "zh": "• 地圖全面升級：標出車主實付電價，一點跳到畫面內最便宜的站\n• 全螢幕搜尋地點與充電站，拖曳地圖自動更新\n• 新增篩選面板；同地點的站合併成一個圖釘，現場資訊與留言一起看\n• 換新手機引導驗證，Tesla 紀錄載入更順；無品牌充電卡帶入站名更準確",
+      "en": "• Map upgrade: see what drivers actually paid and jump to the cheapest station in view\n• Search places and stations on the full-screen map; it updates as you drag\n• New filter panel; stations at the same spot share one pin, with on-site info and comments\n• Smoother Tesla setup on a new phone, and more accurate station names for unbranded charging cards",
+      "ja": "• マップを大幅アップグレード：ドライバーが実際に払った料金を表示し、表示範囲の最安スポットへワンタップ\n• 全画面マップで場所・スポットを検索、動かすと自動で更新\n• 絞り込みパネルを追加。同じ場所のスポットは1つのピンにまとめ、現地情報とコメントも表示\n• 新しい端末でのTesla認証がスムーズに。ブランドなしの充電カードはスポット名をより正確に入力"
     }
   }
 }
