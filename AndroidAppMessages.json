@@ -1,6 +1,6 @@
 {
-  "version": 38,
-  "updatedAt": "2026-12-10",
+  "version": 39,
+  "updatedAt": "2026-12-16",
   "messages": [
     {
       "id": "20261203-charging-notification-request",
@@ -306,18 +306,18 @@
     }
   ],
   "versionTour": {
-    "latestVersion": "1.4.1",
-    "title": "Kwhit 1.4.1 更新",
-    "content": "• 地圖全面升級：標出車主實付電價，一點跳到畫面內最便宜的站\n• 全螢幕搜尋站名與地址，拖曳地圖自動更新\n• 新增篩選面板；同地點的站合併成一個圖釘，現場資訊與留言一起看\n• 無品牌充電卡帶入站名更準確",
+    "latestVersion": "1.4.2",
+    "title": "Kwhit 1.4.2 更新",
+    "content": "• 地圖圖釘聚合更清楚，附近地圖先看電價、點數字放大找站\n• 站點暫停或停止營運會有標章提醒，回報狀態更簡單，推薦也會避開停業站\n• 站點頁顯示位置資訊與備註，充電卡與收據辨識更準確\n• Tesla 等帳單紀錄存檔後可留言，帳單結算後補上充電建議\n• 養車支出編輯後金額即時更新，分類頁閃退修正\n• 修正其他問題、提升穩定度",
     "titleI18n": {
-      "zh": "Kwhit 1.4.1 更新",
-      "en": "Kwhit 1.4.1 Update",
-      "ja": "Kwhit 1.4.1 アップデート"
+      "zh": "Kwhit 1.4.2 更新",
+      "en": "Kwhit 1.4.2 Update",
+      "ja": "Kwhit 1.4.2 アップデート"
     },
     "contentI18n": {
-      "zh": "• 地圖全面升級：標出車主實付電價，一點跳到畫面內最便宜的站\n• 全螢幕搜尋站名與地址，拖曳地圖自動更新\n• 新增篩選面板；同地點的站合併成一個圖釘，現場資訊與留言一起看\n• 無品牌充電卡帶入站名更準確",
-      "en": "• Map upgrade: see what drivers actually paid and jump to the cheapest station in view\n• Search stations and addresses on the full-screen map; it updates as you drag\n• New filter panel; stations at the same spot share one pin, with on-site info and comments\n• More accurate station names for unbranded charging cards",
-      "ja": "• マップを大幅アップグレード：ドライバーが実際に払った料金を表示し、表示範囲の最安スポットへワンタップ\n• 全画面マップでスポット名・住所を検索、動かすと自動で更新\n• 絞り込みパネルを追加。同じ場所のスポットは1つのピンにまとめ、現地情報とコメントも表示\n• ブランドなしの充電カードはスポット名をより正確に入力"
+      "zh": "• 地圖圖釘聚合更清楚，附近地圖先看電價、點數字放大找站\n• 站點暫停或停止營運會有標章提醒，回報狀態更簡單，推薦也會避開停業站\n• 站點頁顯示位置資訊與備註，充電卡與收據辨識更準確\n• Tesla 等帳單紀錄存檔後可留言，帳單結算後補上充電建議\n• 養車支出編輯後金額即時更新，分類頁閃退修正\n• 修正其他問題、提升穩定度",
+      "en": "• Clearer map pin clustering; the nearby map shows prices first, tap a count to zoom in\n• Paused or closed stations now carry a badge, reporting status is simpler, and recommendations skip closed stations\n• Station pages show location info and notes; charging-card and receipt recognition is more accurate\n• Tesla sessions awaiting a bill can get a station comment at save time, with charging tips after the bill settles\n• Car-expense amounts refresh after editing; category-screen crash fixed\n• Plus fixes and stability improvements",
+      "ja": "• マップのピンのまとめ方を改善。近くのマップは料金を先に表示し、数字をタップで拡大\n• 一時停止・営業終了のスポットにバッジを表示。状態の報告が簡単になり、おすすめから営業終了スポットを除外\n• スポットページに位置情報と備考を表示。充電カードと領収書の認識もより正確に\n• Teslaの請求待ち記録は保存時にコメント可能、請求確定後に充電アドバイスを表示\n• 車両支出の編集後に金額がすぐ更新され、カテゴリ画面のクラッシュを修正\n• そのほか不具合の修正と安定性の向上"
     }
   }
 }
