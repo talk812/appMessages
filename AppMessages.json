@@ -1,6 +1,6 @@
 {
-  "version": 65,
-  "updatedAt": "2026-12-16",
+  "version": 66,
+  "updatedAt": "2026-12-17",
   "messages": [
     {
       "id": "20261203-charging-notification-request",
@@ -332,18 +332,18 @@
     }
   ],
   "versionTour": {
-    "latestVersion": "2.3.1",
-    "title": "Kwhit 2.3.1 更新",
-    "content": "• 地圖圖釘聚合更清楚，附近地圖先看電價、點數字放大找站\n• 站點暫停或停止營運會有標章提醒，回報狀態更簡單，推薦也會避開停業站\n• 站點頁顯示位置資訊與備註，充電卡與收據辨識更準確\n• Tesla 等帳單紀錄存檔後可留言，帳單結算後補上充電建議\n• 修正其他問題、提升穩定度",
+    "latestVersion": "2.3.3",
+    "title": "Kwhit 2.3.3 更新",
+    "content": "• 地圖圖釘聚合更清楚，附近地圖先看電價、點數字放大找站\n• 站點暫停或停止營運會有標章提醒，回報狀態更簡單，推薦也會避開停業站\n• 站點頁顯示位置資訊與備註，充電卡與收據辨識更準確\n• Tesla 等帳單紀錄存檔後可留言，帳單結算後補上充電建議\n• 修正附近地圖可能卡住的問題\n• 修正其他問題、提升穩定度",
     "titleI18n": {
-      "zh": "Kwhit 2.3.1 更新",
-      "en": "Kwhit 2.3.1 Update",
-      "ja": "Kwhit 2.3.1 アップデート"
+      "zh": "Kwhit 2.3.3 更新",
+      "en": "Kwhit 2.3.3 Update",
+      "ja": "Kwhit 2.3.3 アップデート"
     },
     "contentI18n": {
-      "zh": "• 地圖圖釘聚合更清楚，附近地圖先看電價、點數字放大找站\n• 站點暫停或停止營運會有標章提醒，回報狀態更簡單，推薦也會避開停業站\n• 站點頁顯示位置資訊與備註，充電卡與收據辨識更準確\n• Tesla 等帳單紀錄存檔後可留言，帳單結算後補上充電建議\n• 修正其他問題、提升穩定度",
-      "en": "• Clearer map pin clustering; the nearby map shows prices first, tap a count to zoom in\n• Paused or closed stations now carry a badge, reporting status is simpler, and recommendations skip closed stations\n• Station pages show location info and notes; charging-card and receipt recognition is more accurate\n• Tesla sessions awaiting a bill can get a station comment at save time, with charging tips after the bill settles\n• Plus fixes and stability improvements",
-      "ja": "• マップのピンのまとめ方を改善。近くのマップは料金を先に表示し、数字をタップで拡大\n• 一時停止・営業終了のスポットにバッジを表示。状態の報告が簡単になり、おすすめから営業終了スポットを除外\n• スポットページに位置情報と備考を表示。充電カードと領収書の認識もより正確に\n• Teslaの請求待ち記録は保存時にコメント可能、請求確定後に充電アドバイスを表示\n• そのほか不具合の修正と安定性の向上"
+      "zh": "• 地圖圖釘聚合更清楚，附近地圖先看電價、點數字放大找站\n• 站點暫停或停止營運會有標章提醒，回報狀態更簡單，推薦也會避開停業站\n• 站點頁顯示位置資訊與備註，充電卡與收據辨識更準確\n• Tesla 等帳單紀錄存檔後可留言，帳單結算後補上充電建議\n• 修正附近地圖可能卡住的問題\n• 修正其他問題、提升穩定度",
+      "en": "• Clearer map pin clustering; the nearby map shows prices first, tap a count to zoom in\n• Paused or closed stations now carry a badge, reporting status is simpler, and recommendations skip closed stations\n• Station pages show location info and notes; charging-card and receipt recognition is more accurate\n• Tesla sessions awaiting a bill can get a station comment at save time, with charging tips after the bill settles\n• Fixed an issue where the nearby map could freeze\n• Plus fixes and stability improvements",
+      "ja": "• マップのピンのまとめ方を改善。近くのマップは料金を先に表示し、数字をタップで拡大\n• 一時停止・営業終了のスポットにバッジを表示。状態の報告が簡単になり、おすすめから営業終了スポットを除外\n• スポットページに位置情報と備考を表示。充電カードと領収書の認識もより正確に\n• Teslaの請求待ち記録は保存時にコメント可能、請求確定後に充電アドバイスを表示\n• 近くのマップが固まることがある問題を修正\n• そのほか不具合の修正と安定性の向上"
     }
   }
 }
