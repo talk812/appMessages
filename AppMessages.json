@@ -1,5 +1,5 @@
 {
-  "version": 72,
+  "version": 73,
   "updatedAt": "2026-12-24",
   "messages": [
     {
@@ -7,7 +7,7 @@
       "title": "Kwhit × EVOASIS 充電金大放送 ⚡",
       "body": "Kwhit 跟 EVOASIS 一起辦的「在 EVOASIS 充電，記錄並評價站點，抽充電金」活動，2026/12/25 起共三檔，總共抽出 103 名、價值 4,000 元的 EVOASIS 充電金：\n🏆 大獎 1,000 元 × 1 名\n⚡ 中獎 100 元 × 12 名\n🔋 普獎 20 元 × 90 名\n\n📅 活動期間\n・第一檔 2026/12/25–2027/1/31，2027/2/5 公布\n・第二檔 2027/2/1–2027/2/28，2027/3/5 公布\n・第三檔 2027/3/1–2027/3/31，2027/4/5 公布\n\n📝 參加方式\n1️⃣ 在 Kwhit 記一筆 EVOASIS 站的充電紀錄，App 跳出活動評價卡後完成評價，審核通過就算\n2️⃣ 照 App 的引導複製活動訊息（含驗證碼，請勿刪改），貼到 Threads 活動貼文底下留言\n\n不同站點各算 1 次抽獎資格，同一站重複評價只算 1 次。需更新到 iOS 2.3.0／Android 1.4.0 以上，Threads 帳號須設為公開。完整規則請看活動貼文。\n\n點下方按鈕前往 Threads 活動貼文 👇",
       "url": "https://www.threads.com/@kwhit.social/post/DhUiJMYoByN",
-      "imageURL": "https://raw.githubusercontent.com/talk812/appMessages/main/images/20261225-evoasis-campaign.jpg",
+      "imageURL": "https://raw.githubusercontent.com/talk812/appMessages/main/images/20261225-evoasis-campaign-logo.jpg",
       "imageName": null,
       "publishedAt": "2026-12-24T13:27:41Z",
       "pinned": false,
