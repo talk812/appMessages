@@ -1,6 +1,6 @@
 {
-  "version": 70,
-  "updatedAt": "2026-12-18",
+  "version": 71,
+  "updatedAt": "2026-12-24",
   "messages": [
     {
       "id": "20261201-community-summary",
@@ -318,6 +318,52 @@
       "zh": "• 地圖圖釘聚合更清楚，附近地圖先看電價、點數字放大找站\n• 站點暫停或停止營運會有標章提醒，回報狀態更簡單，推薦也會避開停業站\n• 站點頁顯示位置資訊與備註，充電卡與收據辨識更準確\n• Tesla 等帳單紀錄存檔後可留言，帳單結算後補上充電建議\n• 修正附近地圖可能卡住的問題\n• 修正其他問題、提升穩定度",
       "en": "• Clearer map pin clustering; the nearby map shows prices first, tap a count to zoom in\n• Paused or closed stations now carry a badge, reporting status is simpler, and recommendations skip closed stations\n• Station pages show location info and notes; charging-card and receipt recognition is more accurate\n• Tesla sessions awaiting a bill can get a station comment at save time, with charging tips after the bill settles\n• Fixed an issue where the nearby map could freeze\n• Plus fixes and stability improvements",
       "ja": "• マップのピンのまとめ方を改善。近くのマップは料金を先に表示し、数字をタップで拡大\n• 一時停止・営業終了のスポットにバッジを表示。状態の報告が簡単になり、おすすめから営業終了スポットを除外\n• スポットページに位置情報と備考を表示。充電カードと領収書の認識もより正確に\n• Teslaの請求待ち記録は保存時にコメント可能、請求確定後に充電アドバイスを表示\n• 近くのマップが固まることがある問題を修正\n• そのほか不具合の修正と安定性の向上"
+    }
+  },
+  "reviewCampaignV2": {
+    "id": "evoasis-20261225",
+    "startAt": "2026-12-24T15:00:00+08:00",
+    "endAt": "2027-03-31T23:59:59+08:00",
+    "operatorIds": [
+      "evoasis"
+    ],
+    "prompt": {
+      "enabled": true,
+      "title": "EVOASIS 充電評價抽充電金",
+      "titleI18n": {
+        "zh": "EVOASIS 充電評價抽充電金",
+        "en": "Review this EVOASIS station to win credit",
+        "ja": "EVOASISのレビューで充電クレジットが当たる"
+      },
+      "body": "在 EVOASIS 充電並留下站點評價，再到 Threads 活動貼文留言，就能參加抽充電金！",
+      "bodyI18n": {
+        "zh": "在 EVOASIS 充電並留下站點評價，再到 Threads 活動貼文留言，就能參加抽充電金！",
+        "en": "Leave a review for this EVOASIS station, then comment on our Threads post to enter the charging credit giveaway!",
+        "ja": "EVOASISのスポットをレビューして、Threadsのキャンペーン投稿にコメントすると充電クレジット抽選に参加できます！"
+      }
+    },
+    "threadsShare": {
+      "enabled": true,
+      "url": "https://www.threads.com/@kwhit.social/post/DhUiJMYoByN",
+      "buttonLabel": "到 Threads 留言參加抽獎",
+      "buttonLabelI18n": {
+        "zh": "到 Threads 留言參加抽獎",
+        "en": "Comment on Threads to enter",
+        "ja": "Threadsでコメントして応募"
+      },
+      "text": "我在 {station} 充電，剛在 Kwhit 留下評價！#{hashtag} {code}",
+      "textI18n": {
+        "zh": "我在 {station} 充電，剛在 Kwhit 留下評價！#{hashtag} {code}",
+        "en": "I charged at {station} and just left a review on Kwhit! #{hashtag} {code}",
+        "ja": "{station}で充電して、Kwhitにレビューを書きました！#{hashtag} {code}"
+      },
+      "hashtag": "KwhitxEVOASIS",
+      "hint": "按下會複製文字（含驗證碼請勿刪改），到 Threads 貼上即可；評價需審核通過，每完成一個新站請再留言一次",
+      "hintI18n": {
+        "zh": "按下會複製文字（含驗證碼請勿刪改），到 Threads 貼上即可；評價需審核通過，每完成一個新站請再留言一次",
+        "en": "Tap to copy text with your code (do not edit) and paste on Threads. Reviews must be approved; comment once per new station.",
+        "ja": "タップで認証コード付きテキストをコピー（変更不可）しThreadsへ貼り付け。承認後に有効、新スポットごとにコメントが必要です。"
+      }
     }
   }
 }
