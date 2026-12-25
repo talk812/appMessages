@@ -1,6 +1,6 @@
 {
-  "version": 74,
-  "updatedAt": "2026-12-25",
+  "version": 75,
+  "updatedAt": "2026-12-26",
   "messages": [
     {
       "id": "20261225-evoasis-campaign",
@@ -322,18 +322,18 @@
     }
   ],
   "versionTour": {
-    "latestVersion": "2.3.3",
-    "title": "Kwhit 2.3.3 更新",
-    "content": "• 地圖圖釘聚合更清楚，附近地圖先看電價、點數字放大找站\n• 站點暫停或停止營運會有標章提醒，回報狀態更簡單，推薦也會避開停業站\n• 站點頁顯示位置資訊與備註，充電卡與收據辨識更準確\n• Tesla 等帳單紀錄存檔後可留言，帳單結算後補上充電建議\n• 修正附近地圖可能卡住的問題\n• 修正其他問題、提升穩定度",
+    "latestVersion": "2.4.0",
+    "title": "Kwhit 2.4.0 更新",
+    "content": "• 車輛頁新增車款圖，可自訂車身顏色（車款圖將陸續補齊，若尚未顯示你的車款請稍候）\n• Siri、捷徑與控制中心可記一筆充電、找附近站\n• 充電詳情新增充電曲線\n• 修正啟動與附近站點可能卡住的問題\n• 修正其他問題、提升穩定度",
     "titleI18n": {
-      "zh": "Kwhit 2.3.3 更新",
-      "en": "Kwhit 2.3.3 Update",
-      "ja": "Kwhit 2.3.3 アップデート"
+      "zh": "Kwhit 2.4.0 更新",
+      "en": "Kwhit 2.4.0 Update",
+      "ja": "Kwhit 2.4.0 アップデート"
     },
     "contentI18n": {
-      "zh": "• 地圖圖釘聚合更清楚，附近地圖先看電價、點數字放大找站\n• 站點暫停或停止營運會有標章提醒，回報狀態更簡單，推薦也會避開停業站\n• 站點頁顯示位置資訊與備註，充電卡與收據辨識更準確\n• Tesla 等帳單紀錄存檔後可留言，帳單結算後補上充電建議\n• 修正附近地圖可能卡住的問題\n• 修正其他問題、提升穩定度",
-      "en": "• Clearer map pin clustering; the nearby map shows prices first, tap a count to zoom in\n• Paused or closed stations now carry a badge, reporting status is simpler, and recommendations skip closed stations\n• Station pages show location info and notes; charging-card and receipt recognition is more accurate\n• Tesla sessions awaiting a bill can get a station comment at save time, with charging tips after the bill settles\n• Fixed an issue where the nearby map could freeze\n• Plus fixes and stability improvements",
-      "ja": "• マップのピンのまとめ方を改善。近くのマップは料金を先に表示し、数字をタップで拡大\n• 一時停止・営業終了のスポットにバッジを表示。状態の報告が簡単になり、おすすめから営業終了スポットを除外\n• スポットページに位置情報と備考を表示。充電カードと領収書の認識もより正確に\n• Teslaの請求待ち記録は保存時にコメント可能、請求確定後に充電アドバイスを表示\n• 近くのマップが固まることがある問題を修正\n• そのほか不具合の修正と安定性の向上"
+      "zh": "• 車輛頁新增車款圖，可自訂車身顏色（車款圖將陸續補齊，若尚未顯示你的車款請稍候）\n• Siri、捷徑與控制中心可記一筆充電、找附近站\n• 充電詳情新增充電曲線\n• 修正啟動與附近站點可能卡住的問題\n• 修正其他問題、提升穩定度",
+      "en": "• Vehicle pages now show your car's artwork with a customizable body color (more models are being added over time—thanks for your patience if yours isn't available yet)\n• Log a charge or find nearby stations with Siri, Shortcuts and Control Center\n• Charging details now include a charging curve\n• Fixed freezes that could occur at launch or when opening nearby stations\n• Plus fixes and stability improvements",
+      "ja": "• 車両ページに車種画像を追加し、ボディカラーを変更可能に（対応車種は順次追加中です。未対応の車種は今しばらくお待ちください）\n• Siri、ショートカット、コントロールセンターで充電の記録や近くのスポット検索が可能に\n• 充電詳細に充電カーブを追加\n• 起動時や近くのスポットを開くときに固まることがある問題を修正\n• そのほか不具合の修正と安定性の向上"
     }
   },
   "reviewCampaignV2": {
