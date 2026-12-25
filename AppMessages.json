@@ -1,6 +1,6 @@
 {
-  "version": 73,
-  "updatedAt": "2026-12-24",
+  "version": 74,
+  "updatedAt": "2026-12-25",
   "messages": [
     {
       "id": "20261225-evoasis-campaign",
@@ -351,11 +351,11 @@
         "en": "Review this EVOASIS station to win credit",
         "ja": "EVOASISのレビューで充電クレジットが当たる"
       },
-      "body": "在 EVOASIS 充電並留下站點評價，再到 Threads 活動貼文留言，就能參加抽充電金！",
+      "body": "記完 EVOASIS 充電紀錄，從系統跳出的評價卡送出後會出現驗證碼和 Threads 按鈕，貼上留言即可抽充電金！",
       "bodyI18n": {
-        "zh": "在 EVOASIS 充電並留下站點評價，再到 Threads 活動貼文留言，就能參加抽充電金！",
-        "en": "Leave a review for this EVOASIS station, then comment on our Threads post to enter the charging credit giveaway!",
-        "ja": "EVOASISのスポットをレビューして、Threadsのキャンペーン投稿にコメントすると充電クレジット抽選に参加できます！"
+        "zh": "記完 EVOASIS 充電紀錄，從系統跳出的評價卡送出後會出現驗證碼和 Threads 按鈕，貼上留言即可抽充電金！",
+        "en": "After logging an EVOASIS charge, submit the review card that pops up to get your verification code and Threads button—paste your comment to enter the giveaway!",
+        "ja": "EVOASISの充電を記録後、表示されるレビューカードから送信すると認証コードとThreadsボタンが出ます。そのまま投稿に貼り付けてコメントすれば応募完了！"
       }
     },
     "threadsShare": {
@@ -374,11 +374,11 @@
         "ja": "{station}で充電して、Kwhitにレビューを書きました！#{hashtag} {code}"
       },
       "hashtag": "KwhitxEVOASIS",
-      "hint": "按下會複製文字（含驗證碼請勿刪改），到 Threads 貼上即可；評價需審核通過，每完成一個新站請再留言一次",
+      "hint": "按下會自動複製文字與驗證碼並開啟 Threads，直接貼上送出即可（驗證碼請勿刪改，每換新站請再留一次）",
       "hintI18n": {
-        "zh": "按下會複製文字（含驗證碼請勿刪改），到 Threads 貼上即可；評價需審核通過，每完成一個新站請再留言一次",
-        "en": "Tap to copy text with your code (do not edit) and paste on Threads. Reviews must be approved; comment once per new station.",
-        "ja": "タップで認証コード付きテキストをコピー（変更不可）しThreadsへ貼り付け。承認後に有効、新スポットごとにコメントが必要です。"
+        "zh": "按下會自動複製文字與驗證碼並開啟 Threads，直接貼上送出即可（驗證碼請勿刪改，每換新站請再留一次）",
+        "en": "Tap to auto-copy your text and code and open Threads—just paste and post (do not edit the code; comment once per new station).",
+        "ja": "タップで文章と認証コードを自動コピーしてThreadsを開きます。そのまま貼り付けて送信してください（認証コードは変更不可・新スポットごとに1回応募可）。"
       }
     }
   }
