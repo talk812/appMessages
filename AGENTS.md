@@ -21,14 +21,14 @@ Decided 2026-12-10. Do not push to `main`.
 
 1. Branch from `main`.
 2. Open a pull request into `main`.
-3. Wait until every GitHub Actions check on that pull request is green.
+3. Wait until every GitHub Actions check on that pull request is green. The Catalog JSON check also runs the `reviewCampaignV2` sync check, so a one-sided campaign change turns it red.
 4. Merge only after Cheng Wei confirms.
 
 All five workflows trigger on `pull_request` only. A direct push to `main` skips them.
 
 ## Checks
 
-Added in pull requests #6–#10. Each workflow runs one script, then the matching proof under `tests/`.
+The five workflows added in pull requests #6–#10 each run one script, then the matching proof under `tests/`. `scripts/check_json.py`, run by the Catalog JSON workflow on every pull request, also runs `scripts/check_review_campaign_sync.py` after the JSON check passes, for the working tree or for `--rev`. A campaign mismatch therefore fails CI without a workflow change. `tests/test_check_json.py`, which that workflow also runs, proves `check_json.py --rev c588cd23` exits 1 and `--rev 7edc55cc` exits 0.
 
 If a check fails, fix the catalog content. Do not edit `scripts/`, `tests/`, or `.github/workflows/` to make a failing catalog pass, and do not skip the check. If you think the check is wrong, stop and tell Cheng Wei.
 
@@ -66,6 +66,14 @@ If a check fails, fix the catalog content. Do not edit `scripts/`, `tests/`, or 
 - **Why.** The app cannot render SVG. Message `20260915-1.8.7` pointed at `images/kwhit1.8.7.svg` (`3ebfd0c`). `4fc9657` switched that field to the PNG. `images/kwhit1.8.7.svg` is still in the repo so an older raw URL keeps resolving. The current catalog points at the PNG. Do not delete the SVG to clean the tree.
 - **Check.** Workflow **Inbox image URL** (pull request #10), `.github/workflows/check-image-url.yml`.
 - **Fix.** Point `imageURL` at a PNG or JPG. Then `python3 scripts/check_image_url.py`.
+
+### reviewCampaignV2 matches across platforms
+
+- **What.** Compare only `reviewCampaignV2` in `AppMessages.json` and `AndroidAppMessages.json`, including nested content and array order. Object key order is ignored. A missing or null campaign means the campaign is off. Both platforms must agree. Messages, `versionTour`, and catalog versions remain independent.
+- **Why.** PR #32 (`c588cd23`) changed only the iOS campaign. The platforms showed different `prompt` and `threadsShare` copy until PR #33 (`7edc55cc`) updated Android.
+- **Publish.** Add, change, or remove the campaign in both files in the same PR. Increase each catalog's integer `version` above its own base version. Run `python3 scripts/check_review_campaign_sync.py` and `python3 scripts/check_catalog_version.py --base origin/main`.
+- **Check.** Workflow **Catalog JSON**, through `python3 scripts/check_json.py`.
+- **Prove.** Run `python3 tests/test_check_review_campaign_sync.py` with both commits available locally. To replay individually, `python3 scripts/check_review_campaign_sync.py --commit c588cd23` must exit 1 and name both differing fields. Run the same command with `--commit 7edc55cc` and expect `ok` (exit 0).
 
 ## Copy left as-is
 
