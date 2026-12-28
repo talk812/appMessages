@@ -28,7 +28,7 @@ All five workflows trigger on `pull_request` only. A direct push to `main` skips
 
 ## Checks
 
-Added in pull requests #6–#10. Each workflow runs one script, then the matching proof under `tests/`.
+The five workflows added in pull requests #6–#10 each run one script, then the matching proof under `tests/`. Run the review campaign check locally before opening a PR. It has no workflow yet.
 
 If a check fails, fix the catalog content. Do not edit `scripts/`, `tests/`, or `.github/workflows/` to make a failing catalog pass, and do not skip the check. If you think the check is wrong, stop and tell Cheng Wei.
 
@@ -66,6 +66,13 @@ If a check fails, fix the catalog content. Do not edit `scripts/`, `tests/`, or 
 - **Why.** The app cannot render SVG. Message `20260915-1.8.7` pointed at `images/kwhit1.8.7.svg` (`3ebfd0c`). `4fc9657` switched that field to the PNG. `images/kwhit1.8.7.svg` is still in the repo so an older raw URL keeps resolving. The current catalog points at the PNG. Do not delete the SVG to clean the tree.
 - **Check.** Workflow **Inbox image URL** (pull request #10), `.github/workflows/check-image-url.yml`.
 - **Fix.** Point `imageURL` at a PNG or JPG. Then `python3 scripts/check_image_url.py`.
+
+### reviewCampaignV2 matches across platforms
+
+- **What.** Compare only `reviewCampaignV2` in `AppMessages.json` and `AndroidAppMessages.json`, including nested content and array order. Object key order is ignored. A missing or null campaign means the campaign is off. Both platforms must agree. Messages, `versionTour`, and catalog versions remain independent.
+- **Why.** PR #32 (`c588cd23`) changed only the iOS campaign. The platforms showed different `prompt` and `threadsShare` copy until PR #33 (`7edc55cc`) updated Android.
+- **Publish.** Add, change, or remove the campaign in both files in the same PR. Increase each catalog's integer `version` above its own base version. Run `python3 scripts/check_review_campaign_sync.py` and `python3 scripts/check_catalog_version.py --base origin/main`.
+- **Prove.** Run `python3 tests/test_check_review_campaign_sync.py` with both commits available locally. To replay individually, `python3 scripts/check_review_campaign_sync.py --commit c588cd23` must exit 1 and name both differing fields. Run the same command with `--commit 7edc55cc` and expect `ok` (exit 0).
 
 ## Copy left as-is
 
