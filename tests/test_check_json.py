@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Prove the JSON check against catalog commits that did not parse."""
+"""Prove the JSON check against catalog commits that did not parse, and the campaign sync check it also runs."""
 
 import subprocess
 import sys
@@ -35,6 +35,15 @@ def main() -> int:
     code, out = run()
     if code != 0 or out.strip() != "ok":
         failures.append(("working tree should pass", code, out))
+
+    # check_json.py also runs the review campaign sync check (PR #32 / #33).
+    code, out = run("--rev", "c588cd23")
+    if code != 1 or "reviewCampaignV2 differs" not in out:
+        failures.append(("PR #32 campaign divergence should fail", code, out))
+
+    code, out = run("--rev", "7edc55cc")
+    if code != 0 or out.strip() != "ok":
+        failures.append(("PR #33 synced campaign should pass", code, out))
 
     if failures:
         for name, code, out in failures:

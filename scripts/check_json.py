@@ -90,9 +90,19 @@ def main() -> int:
         help="Git revision to read. Defaults to the working tree.",
     )
     args = parser.parse_args()
-    errors = check(repo_root(), args.rev)
+    root = repo_root()
+    errors = check(root, args.rev)
     if errors:
         print("\n".join(errors))
+        return 1
+    # The Catalog JSON workflow runs this script on every pull request, so the
+    # review campaign sync check runs here too, without a workflow change.
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import check_review_campaign_sync
+
+    campaign_errors = check_review_campaign_sync.check(root, args.rev)
+    if campaign_errors:
+        print("\n".join(campaign_errors))
         return 1
     print("ok")
     return 0

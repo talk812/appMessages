@@ -20,16 +20,15 @@ Installed apps refetch a catalog when its integer `version` increases. `updatedA
 Decided 2026-12-10. Do not push to `main`.
 
 1. Branch from `main`.
-2. Before opening the pull request, if `reviewCampaignV2` changed in either catalog, run `python3 scripts/check_review_campaign_sync.py` and require exit 0. No workflow runs this check yet.
-3. Open a pull request into `main`.
-4. Wait until every GitHub Actions check on that pull request is green. For campaign changes, also confirm the manual `python3 scripts/check_review_campaign_sync.py` result is attached, because green checks do not cover it.
-5. Merge only after Cheng Wei confirms.
+2. Open a pull request into `main`.
+3. Wait until every GitHub Actions check on that pull request is green. The Catalog JSON check also runs the `reviewCampaignV2` sync check, so a one-sided campaign change turns it red.
+4. Merge only after Cheng Wei confirms.
 
 All five workflows trigger on `pull_request` only. A direct push to `main` skips them.
 
 ## Checks
 
-The five workflows added in pull requests #6–#10 each run one script, then the matching proof under `tests/`. Run the review campaign check locally before opening a PR. It has no workflow yet. Wiring it into a pull request workflow is an open follow-up: the gardening push token lacks `workflow` scope, so `.github/workflows/` cannot be changed here. Until then this check is manual only, and M2 is not automatically guarded.
+The five workflows added in pull requests #6–#10 each run one script, then the matching proof under `tests/`. `scripts/check_json.py`, run by the Catalog JSON workflow on every pull request, also runs `scripts/check_review_campaign_sync.py` after the JSON check passes, for the working tree or for `--rev`. A campaign mismatch therefore fails CI without a workflow change. `tests/test_check_json.py`, which that workflow also runs, proves `check_json.py --rev c588cd23` exits 1 and `--rev 7edc55cc` exits 0.
 
 If a check fails, fix the catalog content. Do not edit `scripts/`, `tests/`, or `.github/workflows/` to make a failing catalog pass, and do not skip the check. If you think the check is wrong, stop and tell Cheng Wei.
 
@@ -73,6 +72,7 @@ If a check fails, fix the catalog content. Do not edit `scripts/`, `tests/`, or 
 - **What.** Compare only `reviewCampaignV2` in `AppMessages.json` and `AndroidAppMessages.json`, including nested content and array order. Object key order is ignored. A missing or null campaign means the campaign is off. Both platforms must agree. Messages, `versionTour`, and catalog versions remain independent.
 - **Why.** PR #32 (`c588cd23`) changed only the iOS campaign. The platforms showed different `prompt` and `threadsShare` copy until PR #33 (`7edc55cc`) updated Android.
 - **Publish.** Add, change, or remove the campaign in both files in the same PR. Increase each catalog's integer `version` above its own base version. Run `python3 scripts/check_review_campaign_sync.py` and `python3 scripts/check_catalog_version.py --base origin/main`.
+- **Check.** Workflow **Catalog JSON**, through `python3 scripts/check_json.py`.
 - **Prove.** Run `python3 tests/test_check_review_campaign_sync.py` with both commits available locally. To replay individually, `python3 scripts/check_review_campaign_sync.py --commit c588cd23` must exit 1 and name both differing fields. Run the same command with `--commit 7edc55cc` and expect `ok` (exit 0).
 
 ## Copy left as-is
