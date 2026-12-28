@@ -20,15 +20,16 @@ Installed apps refetch a catalog when its integer `version` increases. `updatedA
 Decided 2026-12-10. Do not push to `main`.
 
 1. Branch from `main`.
-2. Open a pull request into `main`.
-3. Wait until every GitHub Actions check on that pull request is green.
-4. Merge only after Cheng Wei confirms.
+2. Before opening the pull request, if `reviewCampaignV2` changed in either catalog, run `python3 scripts/check_review_campaign_sync.py` and require exit 0. No workflow runs this check yet.
+3. Open a pull request into `main`.
+4. Wait until every GitHub Actions check on that pull request is green. For campaign changes, also confirm the manual `python3 scripts/check_review_campaign_sync.py` result is attached, because green checks do not cover it.
+5. Merge only after Cheng Wei confirms.
 
 All five workflows trigger on `pull_request` only. A direct push to `main` skips them.
 
 ## Checks
 
-The five workflows added in pull requests #6–#10 each run one script, then the matching proof under `tests/`. Run the review campaign check locally before opening a PR. It has no workflow yet.
+The five workflows added in pull requests #6–#10 each run one script, then the matching proof under `tests/`. Run the review campaign check locally before opening a PR. It has no workflow yet. Wiring it into a pull request workflow is an open follow-up: the gardening push token lacks `workflow` scope, so `.github/workflows/` cannot be changed here. Until then this check is manual only, and M2 is not automatically guarded.
 
 If a check fails, fix the catalog content. Do not edit `scripts/`, `tests/`, or `.github/workflows/` to make a failing catalog pass, and do not skip the check. If you think the check is wrong, stop and tell Cheng Wei.
 
