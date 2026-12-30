@@ -1,5 +1,5 @@
 {
-  "version": 50,
+  "version": 51,
   "updatedAt": "2026-12-30",
   "messages": [
     {
@@ -26,7 +26,7 @@
       "imageURL": "https://raw.githubusercontent.com/talk812/appMessages/main/images/20261225-evoasis-campaign-logo.jpg",
       "imageName": null,
       "publishedAt": "2026-12-24T13:27:41Z",
-      "pinned": false,
+      "pinned": true,
       "popup": true,
       "audience": {
         "countries": [
