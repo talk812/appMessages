@@ -1,7 +1,23 @@
 {
-  "version": 49,
-  "updatedAt": "2026-12-27",
+  "version": 50,
+  "updatedAt": "2026-12-30",
   "messages": [
+    {
+      "id": "20261230-newyear-annual-bonus",
+      "title": "跨年限定 🎁 年訂閱加贈 3 個月",
+      "body": "即日起至 1/3，訂閱 Kwhit 年會員，加碼贈送 3 個月會籍。\n訂閱後私訊 Threads/IG @kwhit.social 提供會員 ID，就幫你加上去。\n\n自動紀錄、地圖價格、97 枚刺繡勳章、車主留言、年度回顧——充電生活，一張卡集滿。\n\n站點詳情多了附近生活機能，廁所、超商、咖啡廳距離多遠都標好了。\n上述新功能即將上線，敬請期待 ⚡\n\n另外 Kwhit × EVOASIS 充電金抽獎進行中，活動至 3/31，參加方式見 Threads @kwhit.social 置頂貼文。",
+      "url": null,
+      "imageURL": "https://raw.githubusercontent.com/talk812/appMessages/main/images/20261230-newyear-annual-bonus.jpg",
+      "imageName": null,
+      "publishedAt": "2026-12-30T06:15:36Z",
+      "pinned": false,
+      "popup": false,
+      "audience": {
+        "countries": [
+          "TW"
+        ]
+      }
+    },
     {
       "id": "20261225-evoasis-campaign",
       "title": "Kwhit × EVOASIS 充電金大放送 ⚡",
