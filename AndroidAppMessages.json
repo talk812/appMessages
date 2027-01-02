@@ -1,6 +1,6 @@
 {
-  "version": 53,
-  "updatedAt": "2026-12-30",
+  "version": 54,
+  "updatedAt": "2027-01-02",
   "messages": [
     {
       "id": "20261230-newyear-annual-bonus",
@@ -312,18 +312,18 @@
     }
   ],
   "versionTour": {
-    "latestVersion": "1.5.2",
-    "title": "Kwhit 1.5.2 更新",
-    "content": "• 新增 52 款車款圖並優化車身換色顯示效果\n• 優化活動抽獎流程：評價後的留言步驟會保留，可隨時查看待留言與「我的抽獎資格」，已回報留言也可直接開啟活動貼文，站點同步顯示活動進度\n• 修正介面排版與其他問題，提升整體穩定度",
+    "latestVersion": "1.6.0",
+    "title": "Kwhit 1.6.0 更新",
+    "content": "• 通知記帳（Beta）：收到充電業者通知就能直接存成紀錄，並和車上紀錄自動合併\n• 個人頁改版，車主名片可自訂配色\n• 成就櫃改版，新增刺繡勳章與城市足跡勳章\n• 站點資訊可查看附近廁所、便利商店與咖啡廳",
     "titleI18n": {
-      "zh": "Kwhit 1.5.2 更新",
-      "en": "Kwhit 1.5.2 Update",
-      "ja": "Kwhit 1.5.2 アップデート"
+      "zh": "Kwhit 1.6.0 更新",
+      "en": "Kwhit 1.6.0 Update",
+      "ja": "Kwhit 1.6.0 アップデート"
     },
     "contentI18n": {
-      "zh": "• 新增 52 款車款圖並優化車身換色顯示效果\n• 優化活動抽獎流程：評價後的留言步驟會保留，可隨時查看待留言與「我的抽獎資格」，已回報留言也可直接開啟活動貼文，站點同步顯示活動進度\n• 修正介面排版與其他問題，提升整體穩定度",
-      "en": "• Added artwork for 52 more vehicle models with refined body-color rendering\n• Improved the campaign raffle flow: the comment step stays after you review, you can check pending comments and \"My entries\" anytime, open the campaign post directly after reporting a comment, and see campaign progress on stations\n• Layout polish, bug fixes, and overall stability improvements",
-      "ja": "• 52車種の車両イラストを追加し、ボディカラー表示をさらに改善\n• キャンペーン応募の流れを改善：レビュー後のコメント手順が残り、未コメントや「応募状況」をいつでも確認でき、報告済みコメントから対象投稿も直接開けるほか、ステーションにも進捗が表示されます\n• レイアウト調整・不具合の修正と全体的な安定性の向上"
+      "zh": "• 通知記帳（Beta）：收到充電業者通知就能直接存成紀錄，並和車上紀錄自動合併\n• 個人頁改版，車主名片可自訂配色\n• 成就櫃改版，新增刺繡勳章與城市足跡勳章\n• 站點資訊可查看附近廁所、便利商店與咖啡廳",
+      "en": "• Notification logging (Beta): save a charge right from an operator's notification, merged with your car's record\n• Redesigned Profile with customizable driver card colors\n• Redesigned achievement cabinet with embroidered medals and City Footprints\n• See nearby restrooms, convenience stores and cafés on station details",
+      "ja": "• 通知から記録（Beta）：充電事業者の通知からそのまま記録でき、車の記録とも自動で統合\n• 「マイページ」をリニューアル、カードの配色を変更可能に\n• 実績棚をリニューアル、刺繍メダルと「街の足あと」を追加\n• スポット情報で近くのトイレ・コンビニ・カフェを確認"
     }
   },
   "reviewCampaignV2": {
